@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "mcp__claude-in-chrome__list_connected_browsers",
+        "hooks": [
+          { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/browser_names.py\"", "timeout": 15 }
+        ]
+      }
+    ]
+  }
+}

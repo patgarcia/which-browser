@@ -1,0 +1,5 @@
+{
+  "name": "chrome-browser-names",
+  "version": "0.1.0",
+  "description": "Shows Chrome profile names instead of bare IDs when Claude lists your connected browsers."
+}

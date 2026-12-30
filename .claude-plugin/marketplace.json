@@ -1,0 +1,13 @@
+{
+  "name": "chrome-browser-names",
+  "owner": {
+    "name": "patgarcia"
+  },
+  "plugins": [
+    {
+      "name": "chrome-browser-names",
+      "source": "./",
+      "description": "Shows Chrome profile names instead of bare IDs when Claude lists your connected browsers."
+    }
+  ]
+}
