@@ -27,4 +27,5 @@ It gives Claude the profile name for each ID, so the names become part of your c
 - It relies on where Chrome and the extension keep their files, so an update of either can break it. Then the names are missing and nothing else changes.
 - Tested on macOS. The Windows and Linux paths are written but untested.
 
-This is an unofficial plugin, not made by Anthropic or Google. MIT license.
+This is an unofficial plugin for use with Google Chrome™. It is not made, endorsed or sponsored by Anthropic or Google.
+Google Chrome is a trademark of Google LLC. MIT license.
