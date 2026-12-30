@@ -1,13 +1,13 @@
 {
-  "name": "which-chrome",
-  "displayName": "Which Chrome",
-  "version": "0.2.2",
-  "description": "Shows each connected browser's profile name instead of a bare ID when Claude lists your browsers.",
+  "name": "which-browser",
+  "displayName": "Which Browser",
+  "version": "0.3.0",
+  "description": "For Google Chrome: shows each connected browser's profile name instead of a bare ID when Claude lists your browsers.",
   "author": {
     "name": "patgarcia",
     "url": "https://github.com/patgarcia"
   },
-  "repository": "https://github.com/patgarcia/which-chrome",
+  "repository": "https://github.com/patgarcia/which-browser",
   "license": "MIT",
   "icon": ".claude-plugin/icon.png"
 }

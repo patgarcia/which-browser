@@ -1,12 +1,12 @@
-# Which Chrome
+# Which Browser
 
 When several Chrome profiles have the Claude extension, Claude sees them as "Browser 1", "Browser 2" and an ID.
 This Claude Code plugin adds the Chrome profile's name each time Claude lists them, so you can tell which is which.
 
 Install:
 
-    claude plugin marketplace add patgarcia/which-chrome
-    claude plugin install which-chrome@which-chrome
+    claude plugin marketplace add patgarcia/which-browser
+    claude plugin install which-browser@which-browser
 
 Then start a new session.
 

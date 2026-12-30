@@ -1,14 +1,14 @@
 {
-  "name": "which-chrome",
-  "description": "Shows each connected browser's profile name instead of a bare ID when Claude lists your browsers.",
+  "name": "which-browser",
+  "description": "For Google Chrome: shows each connected browser's profile name instead of a bare ID when Claude lists your browsers.",
   "owner": {
     "name": "patgarcia"
   },
   "plugins": [
     {
-      "name": "which-chrome",
+      "name": "which-browser",
       "source": "./",
-      "description": "Shows each connected browser's profile name instead of a bare ID when Claude lists your browsers."
+      "description": "For Google Chrome: shows each connected browser's profile name instead of a bare ID when Claude lists your browsers."
     }
   ]
 }
